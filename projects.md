@@ -43,7 +43,7 @@ permalink: /projects/
 			<a href="https://vulpixel.org"><h3 class="project-name"></h3></a>
 			<div class="project-data">
 				<a href="https://tangled.org/vulpixel.org"><img alt="git" height="40" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact-minimal/available/git_vector.svg"></a>
-				<a href="/vulpixel/discord"><img alt="discord-singular" height="40" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact-minimal/social/discord-singular_vector.svg"></a>
+				<a href="https://vulpixel.org/discord"><img alt="discord-singular" height="40" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact-minimal/social/discord-singular_vector.svg"></a>
 			</div>
 			<div class="project-desc">
 				A group of friends creating Minecraft mods with a heavy focus on game design.
