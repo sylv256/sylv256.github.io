@@ -1,6 +1,6 @@
 ---
 layout: redirect
 permalink: /vulpixel/discord/
-redirect: https://discord.com/invite/WTkbaudBDm
+redirect: https://vulpixel.org/discord
 description: "The official Vulpixel Discord server."
 ---
