@@ -12,7 +12,7 @@ keywords:
   - minecraft
   - modding
 slug: on-community-lts
-published: true
+published: false
 author: Sylv
 ---
 
