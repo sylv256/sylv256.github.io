@@ -17,7 +17,7 @@ slug: moving-to-leaflet
 published: true
 ---
 
-[**This post is better on Leaflet.**](https://blog.sylv.gay)
+[**This post is better on Leaflet.**](https://blog.sylv.gay/3mtzk7wv6d22s)
 
 Seeing as Leaflet interoperates with the [ATmosphere](https://lab.leaflet.pub/3mrq6ma5dgs2x) and has richer options for text and embedding than my cursed Jekyll + GitHub Pages setup, I will be moving my blog posts to [my Leaflet publication](https://blog.sylv.gay).
 
