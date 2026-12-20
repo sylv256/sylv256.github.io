@@ -12,7 +12,13 @@
       "id": "did:web:sylv.gay#atproto",
       "type": "Multikey",
       "controller": "did:web:sylv.gay",
-      "publicKeyMultibase": "zQ3shnmjoFLjRVVW5Yy9TU41aPxJjSQCNZWDmYMGsKsA9FbUp"
+      "publicKeyMultibase": "zQ3shcF7ZhnMxpZNSq3fSSWN3oymYLpP7PUZaN1R6yvWcdLR4"
+    },
+    {
+      "id": "did:web:sylv.gay#atproto_kem",
+      "type": "Multikey",
+      "controller": "did:web:sylv.gay",
+      "publicKeyMultibase": "zDnaeqKRL5oJiqPLnRozJdayKzMsc7ohrqVjkV73VJ36L6jxj"
     }
   ],
   "service": [
